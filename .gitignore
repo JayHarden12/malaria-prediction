@@ -21,8 +21,5 @@ Thumbs.db
 # Pytest
 .pytest_cache/
 
-# Model artifacts (large binary)
-artifacts/model.pkl
-
 # Temporary files
 generate_chapters_docx.py
