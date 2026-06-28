@@ -1,0 +1,121 @@
+{
+  "feature_order": [
+    "age",
+    "gender",
+    "fever",
+    "cold",
+    "rigor",
+    "fatigue",
+    "headache",
+    "bitter_tongue",
+    "vomiting",
+    "diarrhoea",
+    "convulsion",
+    "anaemia",
+    "jaundice",
+    "cocacola_urine",
+    "hypoglycaemia",
+    "prostration",
+    "hyperpyrexia"
+  ],
+  "threshold": 0.49,
+  "version": "1.1.0",
+  "trained_at": "2026-06-28T08:25:10.226571+00:00",
+  "seed": 42,
+  "use_smote": false,
+  "n_train_real": 269,
+  "n_train_synthetic": 0,
+  "n_test": 68,
+  "severe_ratio_train": 0.3457,
+  "severe_ratio_test": 0.3382,
+  "metrics": {
+    "accuracy": 0.5735,
+    "precision_severe": 0.4062,
+    "recall_severe": 0.5652,
+    "f1_severe": 0.4727,
+    "confusion_matrix": [
+      [
+        26,
+        19
+      ],
+      [
+        10,
+        13
+      ]
+    ],
+    "auc": 0.5855
+  },
+  "cv_metrics": {
+    "cv_accuracy": 0.5786,
+    "cv_precision_severe": 0.4133,
+    "cv_recall_severe": 0.5345,
+    "cv_f1_severe": 0.4662,
+    "cv_confusion_matrix": [
+      [
+        133,
+        88
+      ],
+      [
+        54,
+        62
+      ]
+    ],
+    "cv_auc": 0.5671
+  },
+  "tradeoff": [
+    {
+      "threshold": 0.2,
+      "recall": 0.871,
+      "precision": 0.359,
+      "accuracy": 0.421,
+      "f1": 0.509
+    },
+    {
+      "threshold": 0.25,
+      "recall": 0.793,
+      "precision": 0.364,
+      "accuracy": 0.451,
+      "f1": 0.499
+    },
+    {
+      "threshold": 0.3,
+      "recall": 0.707,
+      "precision": 0.36,
+      "accuracy": 0.466,
+      "f1": 0.477
+    },
+    {
+      "threshold": 0.35,
+      "recall": 0.647,
+      "precision": 0.362,
+      "accuracy": 0.487,
+      "f1": 0.464
+    },
+    {
+      "threshold": 0.4,
+      "recall": 0.595,
+      "precision": 0.373,
+      "accuracy": 0.516,
+      "f1": 0.458
+    },
+    {
+      "threshold": 0.45,
+      "recall": 0.56,
+      "precision": 0.392,
+      "accuracy": 0.549,
+      "f1": 0.461
+    },
+    {
+      "threshold": 0.5,
+      "recall": 0.5,
+      "precision": 0.408,
+      "accuracy": 0.579,
+      "f1": 0.45
+    }
+  ],
+  "recall_target": 0.9,
+  "recall_first_threshold": 0.16,
+  "operating_point": "balanced (max balanced-accuracy)",
+  "dataset_ref": "Adeboye, Abimbola & Folorunso (2020), Data in Brief, n=337",
+  "notes": "SMOTE applied to the training split only; all reported metrics are on real held-out patients. Discrimination ceiling on this dataset is AUC ~0.58 across model families."
+}
